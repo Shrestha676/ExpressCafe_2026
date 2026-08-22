@@ -35,11 +35,11 @@ const CONFIG = {
   phone: "+977-9841296759", // <-- add real phone number
   whatsapp: "+977-9841296759", // <-- add real WhatsApp number
   email: "expresscafe2026@gmail.com", // <-- add real email
-  address: "Tempo Park, Imadol", // <-- add real address / landmark
+  address: "Imadol Tempo Park, Lalitpur", // <-- add real address / landmark
   hours: "7:00 AM – 10:00 PM, all week", // <-- adjust real hours
   instagram: { handle: "@expresscafe2026", url: "https://instagram.com/expresscafe2026" },
   tiktok: { handle: "@expresscafe2026", url: "https://www.tiktok.com/@expresscafe2026" },
-  facebook: { handle: "Express Cafe", url: "https://facebook.com/expresscafe2026" },
+  facebook: { handle: "Express Cafe", url: "https://www.facebook.com/share/1D7TWmqnoj/" },
   course: {
     title: "Professional Barista Training Course",
     price: 9999, // <-- confirm final course price
