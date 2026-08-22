@@ -441,7 +441,7 @@ function HomeSection({ goTo, reduce }) {
       >
         {[
           { icon: <Gift size={20} />, title: `${CONFIG.birthdayDiscountPercent}% off your birthday`, sub: "Show valid ID on the day", tab: "offer" },
-          { icon: <GraduationCap size={20} />, title: `Barista course · Rs. ${CONFIG.course.price.toLocaleString("en-IN")}`, sub: CONFIG.course.duration, tab: "course" },
+          { icon: <GraduationCap size={20} />, title: `1 Month Barista course including intern · Rs. ${CONFIG.course.price.toLocaleString("en-IN")}`, sub: CONFIG.course.duration, tab: "course" },
           { icon: <Share2 size={20} />, title: `Follow ${CONFIG.instagram.handle}`, sub: "New drinks & offers first", tab: "follow" },
           { icon: <Clock size={20} />, title: `Open ${CONFIG.hours}`, sub: CONFIG.address, tab: "contact" },
         ].map((t) => (
