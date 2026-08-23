@@ -105,13 +105,12 @@ const MENU = [
   ]},
   { id: "momo", no: 7, name: "Momo",
     momoMatrix: {
-      styles: ["Steam", "Jhol", "Fry", "Kothey", "Chilly"],
+      styles: ["Chhoila","Steam", "Jhol", "Fry", "Kothey", "Chilly"],
       rows: [
-        { type: "Chhoila", prices: [270, 290, 290, 290, 250] },
-        { type: "Chicken", prices: [190, 230, 200, 200, 240] },
-        { type: "Buff", prices: [180, 200, 190, 200, 240] },
-        { type: "Veg", prices: [120, 140, 130, 135, 170] },
-        { type: "Paneer", prices: [135, 155, 150, 160, 165] },
+        { type: "Chicken", prices: [270, 190, 230, 200, 220, 250] },
+        { type: "Buff", prices: [250, 180, 220, 190, 200, 240] },
+        { type: "Veg", prices: [160, 120, 140, 130, 130, 170] },
+        { type: "Paneer", prices: [185, 135, 155, 150, 160, 165] },
       ],
     },
     items: [
